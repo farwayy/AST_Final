@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: shop.RunCucumberTest
+-------------------------------------------------------------------------------
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 4, Time elapsed: 1.409 s -- in shop.RunCucumberTest
